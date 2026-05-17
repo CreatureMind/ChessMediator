@@ -1,0 +1,14 @@
+/Users/art/RiderProjects/ChessMediator/ChessMediator/bin/Debug/net9.0/ChessMediator
+/Users/art/RiderProjects/ChessMediator/ChessMediator/bin/Debug/net9.0/ChessMediator.deps.json
+/Users/art/RiderProjects/ChessMediator/ChessMediator/bin/Debug/net9.0/ChessMediator.runtimeconfig.json
+/Users/art/RiderProjects/ChessMediator/ChessMediator/bin/Debug/net9.0/ChessMediator.dll
+/Users/art/RiderProjects/ChessMediator/ChessMediator/bin/Debug/net9.0/ChessMediator.pdb
+/Users/art/RiderProjects/ChessMediator/ChessMediator/obj/Debug/net9.0/ChessMediator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/art/RiderProjects/ChessMediator/ChessMediator/obj/Debug/net9.0/ChessMediator.AssemblyInfoInputs.cache
+/Users/art/RiderProjects/ChessMediator/ChessMediator/obj/Debug/net9.0/ChessMediator.AssemblyInfo.cs
+/Users/art/RiderProjects/ChessMediator/ChessMediator/obj/Debug/net9.0/ChessMediator.csproj.CoreCompileInputs.cache
+/Users/art/RiderProjects/ChessMediator/ChessMediator/obj/Debug/net9.0/ChessMediator.dll
+/Users/art/RiderProjects/ChessMediator/ChessMediator/obj/Debug/net9.0/refint/ChessMediator.dll
+/Users/art/RiderProjects/ChessMediator/ChessMediator/obj/Debug/net9.0/ChessMediator.pdb
+/Users/art/RiderProjects/ChessMediator/ChessMediator/obj/Debug/net9.0/ChessMediator.genruntimeconfig.cache
+/Users/art/RiderProjects/ChessMediator/ChessMediator/obj/Debug/net9.0/ref/ChessMediator.dll
